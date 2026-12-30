@@ -1,0 +1,247 @@
+/* main slider */
+
+.gallery-container{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-size: medium;
+    width: 100%;
+    height: 300px;
+    background-image: url("./images/other-images/attractions.jpg");
+    z-index: 1;
+}
+
+li {
+    list-style: none;
+}
+
+.bg-image {
+    display: flex;
+    background-size: cover;
+    position: absolute;
+    height:500px;
+}
+
+.slider {
+    width: 100%;
+    margin: 0 auto;
+    left: 0;
+}
+.gallery-container{
+    width: 100%;
+    position: relative;
+}
+
+.slider-pic{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.overClass {
+    opacity: 0;
+    color: #fff;
+    width: 80%;
+    height: 83%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transform: translate(-50%, -50%)
+}
+
+.overClass .slider-item-name{
+    font-family: 'Playfair Display';
+    font-size: 24px;
+    position: absolute;
+    padding: auto;
+}
+
+.overClass .exploreSpan {
+    position: absolute;
+    bottom: 25px;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+.overClass .exploreSpan:hover {
+    color: #f08000
+}
+
+.slider .item:hover .overClass{
+    color: #fff;
+    opacity: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.slider .item {
+    position: absolute;
+    width: 250px;
+    background-size: cover;
+    text-align: center;
+    background-color: white;
+    border-radius: 20px;
+    top: 20%;
+    left: calc(40% - 110px);
+    transition: 0.8s;
+
+}
+
+#prev,
+#next {
+    cursor: pointer;
+    color: black;
+    font-size: xx-large;
+}
+
+/* beaches */
+p{
+    line-height: 22px;
+    /* display: block; */
+    font-family: 'sf_pro_textregular',Arial,Helvetica,sans-serif;
+}
+
+#innerContent-heading{
+    font-weight: normal;
+
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.col-md-6{
+    padding: 10px;
+}
+
+#innerContent-heading {
+    padding-bottom: 1rem;
+}
+
+.img-place{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    padding-left: 2rem;
+    color: white;
+    font-size: 22px;
+    margin-top: 14rem;
+    font-family: 'sf_pro_textregular';
+}
+
+
+.locationName{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    padding-left: 2rem;
+    color: white;
+    font-size: 18px;
+    margin-top: 16rem;
+    font-family:'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+
+/* fauna and flora */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --orange: #f28130;
+}
+.mixed_container{
+    font-family: 'sf_pro_textregular',Arial,Helvetica,sans-serif; 
+    padding: 0px 100px;
+}
+
+.tab__item:not(.active-tab) {
+    display: none;
+}
+
+.tab__btns {
+    display: flex;
+    column-gap: .75rem;
+    margin-bottom: 2rem;
+    /* align-items: center; */
+    justify-content: center;
+}
+
+.tab__btn {
+    background-color: white;
+    color: black;
+    margin-top: 30px;
+    border: 2px solid var(--orange);
+    padding: 0.5rem 1.25rem;
+    border-radius: 5rem;
+    font-size: 18px;
+    font-weight:400;
+    cursor: pointer;
+}
+
+.tab__btn.active-tab {
+    color: white;
+    background-color: var(--orange);
+}
+
+/* religious sites */
+span {
+    font-weight: 550; 
+}
+
+.image1{
+    height: 300px;
+    width: 450px;
+    border: 1px solid #f08000;
+    border-radius: 1.25rem;
+    margin: auto;
+}
+
+/* gandhi circuit */
+ .single_container {
+    padding: 2rem 4rem;
+    margin-bottom: 2rem;
+    align-items: center;
+    justify-content: center;
+} 
+
+.single_locations_container {
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    border-radius: 5rem;
+    font-size: 18px;
+    font-weight:400;
+    cursor: pointer;
+}
+
+/* art and crafts */
+.links {
+    text-decoration: none;
+    color: black;
+}
+
+.links:hover {
+    text-decoration: none;
+    color: var(--orange);
+    transition: all 0.4s linear;
+}

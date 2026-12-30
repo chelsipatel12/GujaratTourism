@@ -1,0 +1,161 @@
+/* .bg
+{
+position: sticky;
+background-color: bisque;
+} */
+div
+{
+    display: block;
+}
+.connectWithUs
+{
+    /* background-color: rgb(150, 196, 181); */
+    background: url(connect-us.jpg);
+}
+#c1
+{
+    width: 1100px ;
+}
+.c1
+{
+    position: relative;
+    /* height: 906px; */
+    width: 100%;
+    margin: 0 200px;
+    padding: 70px 0px ;
+}
+
+h2
+{
+    color: #FFFFFF;
+    font-size: 37px !important;
+    font-family: "Playfair Display";
+    padding: 0px 10px 10px 0px;
+}
+
+.img11
+{
+    width: 335px;
+    height: 335px;
+    border-radius: 15px; 
+}
+.img1
+{
+    padding: 10px;
+}
+.img12
+{
+    width: 1060px;
+    height:335px;
+    border-radius: 15px;
+    
+}
+.footer
+{
+    height: 1224px;
+    color: #b2b2b2;
+    background-color: #333333;
+}
+.c2
+{
+    padding: 70px 0px;
+}
+p
+{
+    color: #111111;
+    font-size: 18px ;
+    font-family:"sf_pro_textreguler" ;
+    padding: 0 0 10px ;
+}
+.para
+{
+    font-size: 16px;
+    font-family:"sf_pro_textreguler" ;
+    text-align: justify;}
+.c4 h3 
+{
+    color: #f28130;
+    font-size: 30px ;
+    font-family: "Playfair Display";
+}
+.c4
+{
+    border: 1px solid lightgrey;
+    border-radius: 15px 0 0 15px;
+    float: right;
+    width: 700px;
+}
+.c5
+{
+    float: left;
+}
+.i1{
+    height: 470px; 
+    width: 350px; 
+    float: right; 
+    border: 1px solid white;
+    border-radius: 0 15px 15px 0;
+
+}
+
+#c6,#c2,#c3
+{
+    width: 1100px;
+}
+table
+{
+    border: 2px solid white;
+    text-align: left;
+    width: 100%;    
+}
+ul li a{
+    text-decoration: none;
+    color: #b2b2b2;                    
+    font-size: 15px;
+    font-family:"Arial" ;
+}
+ul li a:hover
+{
+    color:#f28130;
+    text-decoration: none;
+}
+.fh3 ,.fh3 a{
+    font-size:20px;
+    font-family:"sf_pro_textreguler" ;
+    color:#f28130;
+}
+.fh3 a:hover
+{
+    color: white;
+}
+ul,h3
+{
+    /* border: 2px solid white; */
+}
+.col1,.col2
+{
+    width: 200px;
+    padding-left: 30px !important;
+}
+.col1
+{
+    padding-top: 100px ;
+}
+.col2
+{
+    padding-top: 50px ;
+}
+.footend
+{
+    padding-top: 30px;
+}
+.footend p
+{
+    color: #b2b2b2;                    
+    font-size: 15px;
+    font-family:"Arial" ;
+}
+.footrow
+{
+    padding-right: 20px;
+}

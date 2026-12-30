@@ -1,0 +1,877 @@
+/* -----------Nav Bar------------- */
+body {
+    overflow-x: hidden;
+}
+.orangebox
+{
+    height: 750px;
+    width: 100%;
+    display: inline-block;
+    position: absolute;
+    left: 0;
+    transition: width 1s;
+    left: -100%;
+}
+.show-menu{
+    left: 0;
+}
+.nav1{
+    height: 60px;
+    width: 40%;
+    margin: 0px 15% 15%;
+    padding: 10px;
+    display: inline-flex;
+    position: absolute;
+    top: 0px;
+}
+.menu1, .menu2, .menu3 {
+    height: 30px;
+    display: flex; 
+    align-items: center; 
+    margin-right: 25px;
+}
+.menu1,.menu2
+{
+    margin-top: 10px;
+    /* border: 2px solid red; */
+}
+.logo1
+{
+    margin-top: 10px;
+    display: inline-block;
+    margin-right: 260px;
+    position: absolute;
+    margin-left: 1150px;
+}
+.logoimg
+{
+    border-radius: 50%;
+}
+.show-boxes{
+    display: none;
+}
+.menu-icon {
+    height: 1.5px;
+    width: 23px;
+    background-color: white;
+    margin-bottom: 7px;
+}
+.menu2
+{
+    padding: 0px 5px;
+    background-color: white;
+    border-radius: 5px ;
+}
+#menu-icon-middle
+  {
+    width: 14px;
+    transition-property: width; 
+    transition-duration: 0.5s; 
+  }
+.menu1:hover
+  {
+    #menu-icon-middle
+    {
+        width: 22px;
+    }
+  }
+.search1
+{
+    width:25px;
+    padding: 0px 7px;
+    transition:width 2s, background-color 2s;
+}
+.search-input{
+    background: none;
+    outline: none;
+    border: none;
+    width: 150px;
+}
+.search1 a i
+{
+    font-size: 22px;
+    color: black;
+    /* padding-top: 2px; */
+}
+
+.d
+{
+    width:0px;
+    background-color: white;
+    transition:width 2s, background-color 2s;
+}
+.d:hover
+{
+    width:150px;
+    background-color:white;
+}
+.search1:hover
+{
+    width:150px;
+    background-color:white;
+}
+.menu-list1
+{
+    height: 790px;
+    width: 30%;
+    padding: 50px 20px;
+    display: inline-block;
+    background-color: #f28130;
+    position: relative;
+}
+.close__btn{
+    cursor: pointer;
+    color: white;
+    margin-left: 350px;
+    margin-top: 30px;
+}
+
+.dropdown-menu
+{
+    width: 90%;
+}
+.dropdown-item 
+{
+    width: auto;
+    margin: 5px;
+    color: #f28130 !important;
+    /* background-color: #f28130; */
+}
+.menu-list1 ul
+{
+    list-style-type: none;
+}
+.li
+{
+    margin: 15px 5px;
+    padding: 10px 3px;
+}
+.menu-list1 ul .li a
+{
+ /* text-decoration: none; */
+ font: 25px "Playfair Display";
+ color: white;
+}
+
+.menu-list1 ul .li a:hover
+{
+    /* text-decoration: none; */
+    color: black;
+}
+/* -----------Nav End------------- */
+
+
+
+
+
+
+
+
+
+.two2
+{
+    border: 2px solid transparent;
+    background: url("mou.jpeg");
+    height: 800px;
+    width: auto;
+    /* padding: 150px 200px; */
+    background-attachment: fixed;
+    position: relative;
+    /* margin: 50px 0; */
+}
+.box
+{
+    margin: 200px 350px;
+    position: inherit;
+}
+.col6
+{
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+.col6 h2 
+{
+    color: #f28130;
+    font: 30px "Playfair Display";
+    margin:30px 50px;
+
+}
+.col6 p 
+{
+    color: #111111;
+    font-family:"Arial" ;
+    font-size: 17px;
+    margin: 20px 50px;
+}
+.col6 a 
+{
+    text-decoration-color: #f28130 ;
+    color: #b2b2b2;
+    font-size: 15px;
+    margin-left: 50px;
+}
+.row1
+{
+    /* border: 5px solid red; */
+    height: 350px;
+}
+
+
+
+.ran img
+{
+    height: 100%;
+    width: 103%;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.main-page
+{
+    /* display: none; */
+    height: 100%;
+    width: 100%;
+    position:relative;
+    background-image: url(summer2024.jpg) ;
+    background-size: cover;
+}
+
+.filter {
+    filter: blur(3.5px);
+  }
+.background{
+    /* background:url("camel.jpg") no-repeat ; */
+    background:url("Great-Rann-Of-Kutch-Banner.jpg") no-repeat ;
+    background-size: cover;
+    height: 700px;
+    width:100% ;
+    border: 2px solid transparent ;
+}
+.background p
+{
+    color: white;
+    margin-top: 100px;
+    margin-left: 270px;
+    font: 35px "Playfair Display";
+}
+.background p:hover
+{
+    color: black;
+}
+.rowr
+{
+    width: 70%;
+    height: auto;
+    /* border: 2px solid red; */
+    background-color: white;
+    border-radius: 25px;
+}
+.colis6
+{
+/* border: 2px solid green; */
+color: #111111;
+/* padding-bottom: 100px; */
+
+}
+.colis6 h4
+{
+    color: #f28130;
+    font: 30px "Playfair Display";
+    margin-left: 50px;
+}
+.colis6 h6 
+{
+    padding-top: 30px;
+}
+.colis6 p,.colis6 h6
+{
+    font: 15px Arial;
+    color: #111111;
+    margin: 25px 50px;
+    text-align: justify;
+
+}
+.extra
+{
+    height: 500px;
+    width: 1000px;
+}
+.boxb
+{
+    margin: 50px 50px;
+}
+p
+{
+    color: #FFFFFF;
+    font-size: 35px;
+    font-family: "Playfair Display";
+    padding: 0px 10px 10px 0px;
+}
+.bg
+{
+    background: rgb(0, 0, 0); /* Fallback color */
+    background: rgba(0, 0, 0, 0.1); /* Black background with 0.5 opacity */  
+    padding:70px 220px 110px 220px; 
+}
+.b2
+{
+    height:100%;
+    width:100%;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.bg h2 
+{
+    margin-left: 20px;
+    color: white;
+    font:35px "Playfair Display";
+    margin-bottom: 20px;
+}
+.dekhoAhmedabad 
+{
+    background-image: url(experiences1\ \(1\).jpeg.jpg);
+    width: 100%;
+}
+.c111
+{
+    height: 470px;
+    padding: 0;
+    position: relative;
+}
+.onimg
+{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    /* border: 2px solid blue; */
+    height: 470px;
+    width: 1080px;
+    border-radius: 10px;
+    background-color: transparent;
+}
+.onimg p
+{
+    display: none;
+    font: 30px "Playfair Display";
+    color: white;
+    margin-top: 185px;
+    margin-left: 280px;
+}
+.onimg:hover 
+{
+    background-color: black;
+    opacity: 0.6;
+    p 
+    {
+        display: flex;
+    }
+}
+.img
+{
+width:100%; 
+height:200px;
+}
+a
+{
+    text-decoration: none;
+    color: #111111;
+}
+a:active
+{
+    color:black;
+}
+
+a:hover
+{
+    color:#f28130;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* main slider */
+
+.gallery-container{
+    display: flex;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-size: medium;
+    width: 100%;
+    height: 300px;
+    background-image: url("./images/other-images/attractions.jpg");
+    z-index: 1;
+}
+
+li {
+    list-style: none;
+}
+
+.bg-image {
+    display: flex;
+    background-size: cover;
+    position: absolute;
+    height:500px;
+}
+
+.slider {
+    width: 100%;
+    margin: 0 auto;
+    left: 0;
+}
+.gallery-container{
+    width: 100%;
+    position: relative;
+}
+
+.slider-pic{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.overClass {
+    opacity: 0;
+    color: #fff;
+    width: 80%;
+    height: 83%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: 0.5s;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    transform: translate(-50%, -50%)
+}
+
+.overClass .slider-item-name{
+    font-family: 'Playfair Display';
+    font-size: 24px;
+    position: absolute;
+    padding: auto;
+}
+
+.overClass .exploreSpan {
+    position: absolute;
+    bottom: 25px;
+    width: 100%;
+    text-transform: uppercase;
+}
+
+.overClass .exploreSpan:hover {
+    color: #f08000
+}
+
+.slider .item:hover .overClass{
+    color: #fff;
+    opacity: 1;
+    width: 100%;
+    height: 100%;
+}
+
+.slider .item {
+    position: absolute;
+    width: 350px;
+    background-size: cover;
+    text-align: center;
+    background-color: white;
+    border-radius: 20px;
+    top: 20%;
+    left: calc(50% - 110px);
+    transition: 0.8s;
+
+}
+
+#prev,
+#next {
+    cursor: pointer;
+    color: black;
+    font-size: xx-large;
+}
+
+/* beaches */
+p{
+    line-height: 22px;
+    /* display: block; */
+    font-family: 'sf_pro_textregular',Arial,Helvetica,sans-serif;
+}
+
+#innerContent-heading{
+    font-weight: normal;
+
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.col-md-6{
+    padding: 10px;
+}
+
+#innerContent-heading {
+    padding-bottom: 1rem;
+}
+
+.img-place{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    padding-left: 2rem;
+    color: white;
+    font-size: 22px;
+    margin-top: 14rem;
+    font-family: 'sf_pro_textregular';
+}
+
+
+.locationName{
+    width: 100%;
+    height: 100%;
+    top: 0;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    padding-left: 2rem;
+    color: white;
+    font-size: 18px;
+    margin-top: 16rem;
+    font-family:'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+
+/* fauna and flora */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --orange: #f28130;
+}
+.mixed_container{
+    font-family: 'sf_pro_textregular',Arial,Helvetica,sans-serif; 
+    padding: 0px 100px;
+}
+
+.tab__item:not(.active-tab) {
+    display: none;
+}
+
+.tab__btns {
+    display: flex;
+    column-gap: .75rem;
+    margin-bottom: 2rem;
+    /* align-items: center; */
+    justify-content: center;
+} 
+.tab__btn {
+    background-color: white;
+    color: black;
+    margin-top: 30px;
+    border: 2px solid var(--orange);
+    padding: 0.5rem 1.25rem;
+    border-radius: 5rem;
+    font-size: 18px;
+    font-weight:400;
+    cursor: pointer;
+}
+
+.tab__btn.active-tab { 
+    color: white;
+    background-color: var(--orange);
+}
+
+/* religious sites */
+span {
+    font-weight: 550; 
+}
+.img-place,.locationName
+{
+  text-shadow: 5px 5px 10px black;
+  filter: brightness(95%);
+
+}
+.image1{
+    height: 300px;
+    width: 450px;
+    border: 1px solid #f08000;
+    border-radius: 1.25rem;
+    margin: auto;
+  /* background: rgba(0, 0, 0, 0.9); Black background with 0.5 opacity */
+}
+
+/* gandhi circuit */
+ .single_container {
+    padding: 2rem 4rem;
+    margin-bottom: 2rem;
+    align-items: center;
+    justify-content: center;
+} 
+
+.single_locations_container {
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    color: black;
+    border-radius: 5rem;
+    font-size: 18px;
+    font-weight:400;
+    cursor: pointer;
+}
+
+/* art and crafts */
+.links {
+    text-decoration: none;
+    color: black;
+}
+
+.links:hover {
+    text-decoration: none;
+    color: var(--orange);
+    transition: all 0.4s linear;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .bg
+{
+position: sticky;
+background-color: bisque;
+} */
+.connectWithUs
+{
+    /* background-color: rgb(150, 196, 181); */
+    background: url(connect-us.jpg);
+    background-size: cover;
+    width: 100%;
+    position: relative;
+    /* border: 2px solid red; */ 
+}
+#c1
+{
+    width: 1100px ;
+}
+.c1
+{
+    position: relative;
+    /* height: 906px; */
+    width: 100%;
+    margin: 0 200px;
+    padding: 70px 0px ;
+}
+
+.cn
+{
+    color: #FFFFFF;
+    font-size: 37px !important;
+    font-family: "Playfair Display";
+    padding: 0px 10px 10px 0px;
+}
+
+.img11
+{
+    width: 335px;
+    height: 335px;
+    border-radius: 15px; 
+}
+.img1
+{
+    padding: 10px;
+    position: relative;
+    /* border: 2px solid green; */
+}
+.img1:hover
+{
+    .icon
+    {
+    color: #f28130;
+    }
+}
+.icon
+{
+    position: absolute;
+    /* border: 2px solid red; */
+    height: 100px;
+    width: 250px;
+    top: 20px;
+    left: 30px;
+    padding: 10px;
+    color: white;
+    /* font-size: 15px; */
+}
+.icon span 
+{           
+    margin-left: 10px;
+    /* left: 10px;
+    top: 5px; */
+    line-height: 20px;
+    font-size: 22px;
+}
+.img12
+{
+    width: 1060px;
+    height:335px;
+    border-radius: 15px;
+    
+}
+/* .footer
+{
+    height: 1224px;
+    color: #b2b2b2;
+    background-color: #333333;
+} */
+.c2
+{
+    padding: 70px 0px;
+}
+p
+{
+    color: #111111;
+    font-size: 18px ;
+    font-family:"sf_pro_textreguler" ;
+    padding: 0 0 10px ;
+}
+.para
+{
+    font-size: 16px;
+    font-family:"sf_pro_textreguler" ;
+    text-align: justify;}
+.c4 h3 
+{
+    color: #f28130;
+    font-size: 30px ;
+    font-family: "Playfair Display";
+}
+.c4
+{
+    border: 1px solid lightgrey;
+    border-radius: 15px 0 0 15px;
+    float: right;
+    width: 700px;
+}
+.c5
+{
+    float: left;
+}
+.i1{
+    height: 470px; 
+    width: 350px; 
+    float: right; 
+    border: 1px solid white;
+    border-radius: 0 15px 15px 0;
+
+}
+
+#c6,#c2,#c3
+{
+    width: 1100px;
+}
+table
+{
+    border: 2px solid white;
+    text-align: left;
+    width: 100%;    
+}
+ul li a{
+    text-decoration: none;
+    color: #b2b2b2;                    
+    font-size: 15px;
+    font-family:"Arial" ;
+}
+ul li a:hover
+{
+    color:#f28130;
+    text-decoration: none;
+}
+.fh3 ,.fh3 a{
+    font-size:20px;
+    font-family:"sf_pro_textreguler" ;
+    color:#f28130;
+}
+.fh3 a:hover
+{
+    color: white;
+}
+.col1,.col2
+{
+    width: 200px;
+    padding-left: 30px !important;
+}
+.col1
+{
+    padding-top: 100px ;
+}
+.col2
+{
+    padding-top: 50px ;
+}
+/* ----------Footer---------- */
+.footer
+{
+    height: 1224px;
+    color: #b2b2b2;
+    background-color: #333333;
+}
+.footend
+{
+    padding-top: 30px;
+}
+.footend p
+{
+    color: #b2b2b2;                    
+    font-size: 15px;
+    font-family:"Arial" ;
+}
+.footrow
+{
+    padding-right: 20px;
+}
+.footcol2
+{
+    padding: 70px;
+}
+.logo2
+{
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+    margin-left: 100px
+}
+/* ----------Footer End---------- */

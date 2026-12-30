@@ -1,0 +1,159 @@
+.two
+{
+    background: url("mou.jpeg");
+    height: 700px;
+    width: auto;
+    padding: 150px 200px;
+    background-attachment: fixed;
+    position: relative;
+}
+.one,.three
+{
+    height: 700px;
+    width: auto;
+}
+.col6
+{
+    background-color: white;
+}
+.row1
+{
+    border: 5px solid red;
+    height: 400px;
+}
+.one {
+    background-color: rgb(159, 121, 194);
+}
+input
+{
+    overflow:visible;
+}
+.nav1 {
+    height: 50px;
+    width: 70%;
+    margin: 0px 15% 15%;
+    padding: 10px;
+    background-color: #474646;
+    display: flex;
+    align-items: center;
+}
+.menu1, .menu2, .menu3 {
+    height: 30px;
+    display: flex; 
+    align-items: center; 
+    margin-right: 20px;
+}
+.menu-icon {
+    height: 1px;
+    width: 22px;
+    background-color: white;
+    margin-bottom: 7px;
+}
+.menu2
+{
+    padding: 0px 5px;
+    background-color: white;
+    border-radius: 5px ;
+}
+#menu-icon-middle
+  {
+    width: 14px;
+    transition-property: width; 
+    transition-duration: 0.5s; 
+  }
+.menu1:hover
+  {
+    #menu-icon-middle
+    {
+        width: 22px;
+    }
+  }
+.search1
+{
+    padding: 0px 5px;
+}
+.search-input{
+    background: none;
+    outline: none;
+    border: none;
+    width: 150px;
+}
+.search1 a i
+{
+    font-size: 22px;
+    color: black;
+    /* padding-top: 2px; */
+}
+/* .search-input
+{
+    height: 25px;
+    width: 150px;
+    background-color: white;
+    border: 1px solid white;
+} */
+.orangebox
+{
+    height: 750px;
+    width: 100%;
+    display: inline-block;
+    /* background-color:transparent */
+    /* opacity: 1; */
+    position: absolute;
+    left: 0;
+    z-index: 1;
+    display: none;
+}
+.menu-list1
+{
+    height: 775px;
+    width: 30%;
+    display: inline-block;
+    background-color: #f28130;
+    position: absolute;
+    
+}
+.bg
+{
+    height: 750px;
+    width: 100%;
+    display: inline-block;
+    background-color: gray;
+    /* opacity: 1; */
+    background: url("JUNGLE_BANNER_2.jpg");
+    /* position: relative; */
+}
+.menu-list1
+{
+    height: 750px;
+    width: 400px;
+    display: inline-block;
+    background-color: #f28130;
+    /* position: relative; */
+    
+}
+.menu-list2
+{
+    height: 750px;
+    width: 400px;
+    display: inline-block;
+    background-color: white;
+    /* position: relative; */
+}
+.d
+{
+    width:0px;
+    background-color: white;
+    transition:width 2s, background-color 2s;
+}
+.d:hover
+{
+    height: 25px;
+    width:150px;
+    background-color:white;
+}
+
+
+
+
+
+
